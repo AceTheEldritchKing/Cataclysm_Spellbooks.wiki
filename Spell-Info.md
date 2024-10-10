@@ -28,6 +28,7 @@ This spell summons abyssal mine all around the caster in all directions. When an
 Similar to spells like Charge and Haste, Abysssal Predator increases the movement and damage stats of the caster when they are underwater or in the rain. Their swim speed is also increased.
 
 **Tidal Tear:**
+![abyssal_slash](https://github.com/user-attachments/assets/1e2e5554-56b9-4e91-93a8-9a0d70f6f4df)
 
 The caster swings in front of them with pure Abyssal magic, slashing entities similar to Flaming Strike. The damage of this spell is boosted if the target is afflicted with any of the abyssal debuffs.
 
