@@ -1,6 +1,15 @@
 # Spells
 Cataclysm: Spellbooks adds in a variety of spells to Iron's Spells and Spellbooks, including a new school called the Abyssal school. Many of the spells in this addon are based around the various bosses from L_Ender's Cataclysm, including the Leviathan, Ignis, Ender Guardian and many more!
 
+### Unlocking Spells
+Certain spells need to be unlocked before they are crafted. This involves either holding an item in your mainhand or having one in your inventory. These vary by version of the mod currently (this will be amended Soon!)
+
+Versions 1.19-1.20: 
+- Have Burning Manuscripts in the inventory to unlock Ignis fire spells.
+- Have Frozen Tablets in the inventory to unlock Maledictus ice spells.
+- Have the Strange Disc in the inventory or Disc Driver equipped to unlock Harbinger technomancy spells
+- Hold the Tidal Claw in your mainhand to unlock certain Abyssal spells.
+
 ## Abyssal
 **Abyssal Beam:** 
 ![void_beam](https://github.com/user-attachments/assets/607d85a8-04d6-47b8-8a33-b300ed885cbf)
