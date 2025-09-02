@@ -93,3 +93,7 @@ The caster shoots out a volley of Ignis fireballs, with the final fireball being
 ## Lightning
 
 ## Nature
+
+## Blood
+
+## Technomancy
